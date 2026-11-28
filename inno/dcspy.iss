@@ -29,57 +29,57 @@ ArchitecturesAllowed=x64compatible
 ; the 64-bit view of the registry.
 ArchitecturesInstallIn64BitMode=x64compatible
 DisableProgramGroupPage=yes
-LicenseFile=D:\a\dcspy\dcspy\LICENSE.md
+LicenseFile=D:\a\pyi\pyi\LICENSE.md
 ; Uncomment the following line to run in non administrative install mode (install for current user only).
 ;PrivilegesRequired=lowest
-OutputDir=D:\a\dcspy\dcspy\inno
+OutputDir=D:\a\pyi\pyi\inno
 OutputBaseFilename=dcspy_3.9.1_setup
-SetupIconFile=D:\a\dcspy\dcspy\inno\SetupClassicIcon.ico
+SetupIconFile=D:\a\pyi\pyi\inno\SetupClassicIcon.ico
 SolidCompression=yes
 WizardStyle=modern
 
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
-Name: "bulgarian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Bulgarian.isl"
-Name: "catalan"; MessagesFile: "D:\a\dcspy\dcspy\inno\Catalan.isl"
-Name: "corsican"; MessagesFile: "D:\a\dcspy\dcspy\inno\Corsican.isl"
-Name: "czech"; MessagesFile: "D:\a\dcspy\dcspy\inno\Czech.isl"
-Name: "danish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Danish.isl"
-Name: "dutch"; MessagesFile: "D:\a\dcspy\dcspy\inno\Dutch.isl"
-Name: "finnish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Finnish.isl"
-Name: "french"; MessagesFile: "D:\a\dcspy\dcspy\inno\French.isl"
-Name: "german"; MessagesFile: "D:\a\dcspy\dcspy\inno\German.isl"
-Name: "hungarian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Hungarian.isl"
-Name: "icelandic"; MessagesFile: "D:\a\dcspy\dcspy\inno\Icelandic.isl"
-Name: "italian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Italian.isl"
-Name: "japanese"; MessagesFile: "D:\a\dcspy\dcspy\inno\Japanese.isl"
-Name: "korean"; MessagesFile: "D:\a\dcspy\dcspy\inno\Korean.isl"
-Name: "norwegian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Norwegian.isl"
-Name: "polish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Polish.isl"
-Name: "portuguese"; MessagesFile: "D:\a\dcspy\dcspy\inno\Portuguese.isl"
-Name: "russian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Russian.isl"
-Name: "slovak"; MessagesFile: "D:\a\dcspy\dcspy\inno\Slovak.isl"
-Name: "slovenian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Slovenian.isl"
-Name: "spanish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Spanish.isl"
-Name: "swedish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Swedish.isl"
-Name: "turkish"; MessagesFile: "D:\a\dcspy\dcspy\inno\Turkish.isl"
-Name: "ukrainian"; MessagesFile: "D:\a\dcspy\dcspy\inno\Ukrainian.isl"
+Name: "bulgarian"; MessagesFile: "D:\a\pyi\pyi\inno\Bulgarian.isl"
+Name: "catalan"; MessagesFile: "D:\a\pyi\pyi\inno\Catalan.isl"
+Name: "corsican"; MessagesFile: "D:\a\pyi\pyi\inno\Corsican.isl"
+Name: "czech"; MessagesFile: "D:\a\pyi\pyi\inno\Czech.isl"
+Name: "danish"; MessagesFile: "D:\a\pyi\pyi\inno\Danish.isl"
+Name: "dutch"; MessagesFile: "D:\a\pyi\pyi\inno\Dutch.isl"
+Name: "finnish"; MessagesFile: "D:\a\pyi\pyi\inno\Finnish.isl"
+Name: "french"; MessagesFile: "D:\a\pyi\pyi\inno\French.isl"
+Name: "german"; MessagesFile: "D:\a\pyi\pyi\inno\German.isl"
+Name: "hungarian"; MessagesFile: "D:\a\pyi\pyi\inno\Hungarian.isl"
+Name: "icelandic"; MessagesFile: "D:\a\pyi\pyi\inno\Icelandic.isl"
+Name: "italian"; MessagesFile: "D:\a\pyi\pyi\inno\Italian.isl"
+Name: "japanese"; MessagesFile: "D:\a\pyi\pyi\inno\Japanese.isl"
+Name: "korean"; MessagesFile: "D:\a\pyi\pyi\inno\Korean.isl"
+Name: "norwegian"; MessagesFile: "D:\a\pyi\pyi\inno\Norwegian.isl"
+Name: "polish"; MessagesFile: "D:\a\pyi\pyi\inno\Polish.isl"
+Name: "portuguese"; MessagesFile: "D:\a\pyi\pyi\inno\Portuguese.isl"
+Name: "russian"; MessagesFile: "D:\a\pyi\pyi\inno\Russian.isl"
+Name: "slovak"; MessagesFile: "D:\a\pyi\pyi\inno\Slovak.isl"
+Name: "slovenian"; MessagesFile: "D:\a\pyi\pyi\inno\Slovenian.isl"
+Name: "spanish"; MessagesFile: "D:\a\pyi\pyi\inno\Spanish.isl"
+Name: "swedish"; MessagesFile: "D:\a\pyi\pyi\inno\Swedish.isl"
+Name: "turkish"; MessagesFile: "D:\a\pyi\pyi\inno\Turkish.isl"
+Name: "ukrainian"; MessagesFile: "D:\a\pyi\pyi\inno\Ukrainian.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\certifi\*"; DestDir: "{app}\certifi"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\dcspy\*"; DestDir: "{app}\dcspy"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\librt\*"; DestDir: "{app}\librt"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\lupa\*"; DestDir: "{app}\lupa"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\PIL\*"; DestDir: "{app}\PIL"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\pydantic_core\*"; DestDir: "{app}\pydantic_core"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\PySide6\*"; DestDir: "{app}\PySide6"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\shiboken6\*"; DestDir: "{app}\shiboken6"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\yaml\*"; DestDir: "{app}\yaml"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "D:\a\pyi\pyi\dcs_py.dist\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\certifi\*"; DestDir: "{app}\certifi"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\dcspy\*"; DestDir: "{app}\dcspy"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\librt\*"; DestDir: "{app}\librt"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\lupa\*"; DestDir: "{app}\lupa"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\PIL\*"; DestDir: "{app}\PIL"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\pydantic_core\*"; DestDir: "{app}\pydantic_core"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\PySide6\*"; DestDir: "{app}\PySide6"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\shiboken6\*"; DestDir: "{app}\shiboken6"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "D:\a\pyi\pyi\dcs_py.dist\yaml\*"; DestDir: "{app}\yaml"; Flags: ignoreversion recursesubdirs createallsubdirs
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files
 
 [Icons]
