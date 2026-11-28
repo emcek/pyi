@@ -1,4 +1,4 @@
-## 3.9.3
+## 3.9.4
 * Fix GKeys weren't working for the Apache - #626 (@emcek)
 * Remove support for Python 3.10 - #627 (@emcek)
 * Internal:
