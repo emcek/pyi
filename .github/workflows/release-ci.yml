@@ -62,7 +62,7 @@ jobs:
       - name: "Create Release"
         uses: softprops/action-gh-release@v3
         env:
-          GITHUB_TOKEN: ${{ secrets.REL_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PYI_REL_TOKEN }}
         with:
           tag_name: ${{ github.ref }}
           name: dcspy ${{ steps.version.outputs.number }}
@@ -94,6 +94,3 @@ jobs:
           mkdir dist
           mv *.whl *.tar.gz dist/
           ls -la dist/
-
-      - name: "Deploy to PyPI"
-        uses: pypa/gh-action-pypi-publish@release/v1
